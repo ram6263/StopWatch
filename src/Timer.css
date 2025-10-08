@@ -1,0 +1,13 @@
+.timer{
+    width: 100%;
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(72, 53, 53);
+}
+.digit{
+    font-size: 3rem;
+}
+.mili-sec{
+    color: orange;
+}
